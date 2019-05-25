@@ -29,3 +29,9 @@ FastQC was used to check the quality of the reads. Three different scripts were 
 # Assembly validation - MUMmerplot
 Batch-script
 
+# Genome Annotation - Maker2
+Batch-script
+
+# Alignment - TopHat
+
+# Differential Expression - HTSeq 
