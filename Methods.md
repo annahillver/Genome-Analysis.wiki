@@ -7,7 +7,7 @@ Before running any analyses the modules for the program had to be loaded using t
 In the cases when the analyses were run by a batch script the command was added in the beginning of the script to load the relevant modules.
 
 # Collecting raw data
-The raw data was provided by the TAs of this project. To create softlinks from my home directory to the raw data the following commands were used.
+The raw data was provided by the TAs of this project. Since the bat-genome is to big to run the analyses on in this course, only a subset of the genome was provided. To create softlinks from my home directory to the raw data the following commands were used.
 
 `ln -s /proj/g2019003/nobackup/private/Your_Project/raw_data/file ./raw_data/`
 
@@ -33,5 +33,7 @@ Batch-script
 Batch-script
 
 # Alignment - TopHat
+Batch
 
 # Differential Expression - HTSeq 
+Batch
