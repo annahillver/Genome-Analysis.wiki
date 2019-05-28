@@ -15,7 +15,12 @@ The raw data was provided by the TAs of this project. Since the bat-genome is to
 FastQC was used to check the quality of the reads. Three different scripts were created, one for the WGS data, one for the raw RNA data and one for the pre-trimmed RNA data. The scripts can be found in the scripts folder. 
 
 # Trimming
+
+To improve the quality of the raw RNA data, Trimmomatic was used to trim the reads. The following command was executed in the command line to run Trimmomatic:
+
 `java -jar trimmomatic-0.35.jar PE -phred33 sel2_SRR1719266.1.fastq.gz sel2_SRR1719266.fastq.gz output_forward_paired.fastq.gz output_forward_unpaired.fastq.gz output_reverse_paired.fq.gz output_reverse_unpaired.fq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36`
+
+The parameters LEADING, TRAILING, SLIDINGWINDOW and MINLEN was set according to the parameters used in the paper. 
 
 # Assembly
 ## DNA - SOAPdenovo
