@@ -20,10 +20,14 @@ To improve the quality of the raw RNA data, Trimmomatic was used to trim the rea
 
 `java -jar trimmomatic-0.35.jar PE -phred33 sel2_SRR1719266.1.fastq.gz sel2_SRR1719266.fastq.gz output_forward_paired.fastq.gz output_forward_unpaired.fastq.gz output_reverse_paired.fq.gz output_reverse_unpaired.fq.gz LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36`
 
-The parameters LEADING, TRAILING, SLIDINGWINDOW and MINLEN was set according to the parameters used in the paper. 
+The parameters LEADING, TRAILING, SLIDINGWINDOW and MINLEN was set according to the values used in the paper. 
+
+When the trimming of the raw RNA reads were finished, the quality was checked once again on the trimmed reads, using FastQC as described above, to make sure that the quality was improved. 
 
 # Assembly
 ## DNA - SOAPdenovo
+For the genome assembly, SOAPdenovo was used, which is a way to align the provided DNA reads to try to recreate the original genome. The first step in SOAPdenovo is to create a configuration file which contains some global information and defines the input libraries. 
+
 `SOAPdenovo-127 merall -s soapdenovo_wgs.config -K 49 -R -o output_soapdenovo_wgs`
 
 ## RNA - Trinity
@@ -31,7 +35,7 @@ The parameters LEADING, TRAILING, SLIDINGWINDOW and MINLEN was set according to 
  --right /home/annahi/genome_analysis/01_preprocessing/results_trimmomatic_rna/out_rna_2P.fastq.gz
  --CPU 2 --output /home/annahi/genome_analysis/02_assembly/rna_trinity_assembly`
 
-# Assembly validation - MUMmerplot
+## Assembly validation - MUMmerplot
 Batch-script
 
 # Genome Annotation - Maker2
