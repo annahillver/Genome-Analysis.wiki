@@ -28,7 +28,7 @@ When the trimming of the raw RNA reads were finished, the quality was checked on
 ## DNA - SOAPdenovo
 For the genome assembly, SOAPdenovo was used, which is a way to align the provided DNA reads to try to recreate the original genome. The first step in SOAPdenovo is to create a configuration file which contains some global information and defines the input libraries. 
 
-
+<img width="712" alt="Skärmavbild 2019-05-29 kl  13 10 54" src="https://user-images.githubusercontent.com/49228087/58553307-e685dc80-8214-11e9-9875-5b8b498d1645.png">
 
 `SOAPdenovo-127 merall -s soapdenovo_wgs.config -K 49 -R -o output_soapdenovo_wgs`
 
