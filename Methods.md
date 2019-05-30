@@ -43,13 +43,19 @@ To improve the assembly I tried to run GapCloser in order to remove some of the 
 
 Unfortunately this command did not work, and the new .scafSeq files turned out to be empty. After some troubleshooting I decided to move on using the reference genome instead of my own assembly.
 
+## Assembly validation - MUMmerplot
+Before moving on with the reference-genome I wanted to check the quality of my genome assembly, even though I did not succeed with the GapCloser. For the validation I used MUMmerplot and I created a batch script to run the application. The script can be found in the Scripts folder. 
+
+Batch-script
+
 ## RNA - Trinity
+The transcriptome assembly was created using Trinity. The assembly was created based on the paired end reads that I had trimmed myself using Trimmomatic. The following command was executed in the command line:
+
 `Trinity --seqType fq --max_memory 10G --left /home/annahi/genome_analysis/01_preprocessing/results_trimmomatic_rna/out_rna_1P.fastq.gz
  --right /home/annahi/genome_analysis/01_preprocessing/results_trimmomatic_rna/out_rna_2P.fastq.gz
  --CPU 2 --output /home/annahi/genome_analysis/02_assembly/rna_trinity_assembly`
 
-## Assembly validation - MUMmerplot
-Batch-script
+This resulted in an output Trinity.Fasta which contains the actual transcriptome assembly. 
 
 # Genome Annotation - Maker2
 Batch-script
