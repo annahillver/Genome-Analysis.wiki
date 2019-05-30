@@ -36,6 +36,13 @@ From figure 1, you can see that the the first library SRR5819799 have the averag
 
 `SOAPdenovo-127 merall -s soapdenovo_wgs.config -K 49 -R -o output_soapdenovo_wgs`
 
+### GapCloser
+To improve the assembly I tried to run GapCloser in order to remove some of the gaps that had appeared. The following command was executed in the command line from the directory containing the SOAPdenovo configuration file:
+
+`GapCloser -b soapdenovo_wgs.config -a output_soapdenovo_wgs.scafSeq -o output_soapdenovo_wgs.new.scafSeq -t 8 >> SOAPdenovo.log`
+
+Unfortunately this command did not work, and the new .scafSeq files turned out to be empty. After some troubleshooting I decided to move on using the reference genome instead of my own assembly.
+
 ## RNA - Trinity
 `Trinity --seqType fq --max_memory 10G --left /home/annahi/genome_analysis/01_preprocessing/results_trimmomatic_rna/out_rna_1P.fastq.gz
  --right /home/annahi/genome_analysis/01_preprocessing/results_trimmomatic_rna/out_rna_2P.fastq.gz
