@@ -58,7 +58,8 @@ The transcriptome assembly was created using Trinity. The assembly was created b
 This resulted in an output Trinity.Fasta which contains the actual transcriptome assembly. 
 
 # Genome Annotation - Maker2
-Batch-script
+The Maker2-pipeline was then used to train e gene prediction model. 
+
 
 # Alignment - TopHat
 Batch
