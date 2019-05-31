@@ -86,8 +86,7 @@ When augustus was done, I ran maker one last time.
 The last step of the analysis was to try to examine the expression in the different development stages and tissues in order to make any biological interpretations. 
 
 ## Alignment - TopHat
-First I had to align 
-
+First I had to align the provided RNA reads to the reference genome using tophat. I performed tophat twice, fist using all the paired and unpaired reads at the same time, and the with all the reads decided into its development stages and tissues. I created two different scripts for the different tophat runs. Both scripts can be found in the scripts folder. To get tophat to work I first had to create a Bowtie index file, which I created in the 
+first tophat script. Then I used the same bowtie index in the second script.
 
 ## Reads count - HTSeq
-Batch
