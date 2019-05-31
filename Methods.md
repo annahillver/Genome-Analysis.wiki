@@ -58,28 +58,26 @@ The transcriptome assembly was created using Trinity. The assembly was created b
 This resulted in an output Trinity.Fasta which contains the actual transcriptome assembly. 
 
 # Genome Annotation - Maker2
-The Maker2-pipeline was then used to train e gene prediction model, although my pipeline was a bit modified. I used the following steps for my annotation.
+The Maker2-pipeline was then used to train e gene prediction model, although my pipeline was a bit modified. I followed [this](https://reslp.github.io/blog/My-MAKER-Pipeline/) guide to perform maker, but made som changes that I will describe below.
 
-1. Create control files.
+For the control-file I started with the reference genome as the genome assembly and the trinity output Trinity.Fasta as transciptome assembly. 
 
-The following command was executed to create the control files needed to run maker:
+To actually run maker I created a Batch-script since this might take some time to run, and the script can be found in the scripts folder. The script had to be placed in the same folder as the control-files to be able to run.
 
-`maker -CTL`
+First I trained the prediction using SNAP twice. For each round the validation using fathom showed no errors so I could skip the steps to remove the errors. The second round I edited the control-file to include the previous prediction from SNAP. 
 
-2. Edit the file maker_opts.ctrl
+At last I also trained once using Augustus. According to the maker-guide linked above I should have created a new species for my training, but I used human as species instead. 
 
-Define the following lines in the control file:
+An extra step that was needed to get to perform to get Augustus to work on UPPMAX/Rackham was to create a folder called config in the maker.output directory and the  copy the folder with all the species to the new folder and then change the permissions for human. The following commands were executed:
 
-`genome=/home/annahi/genome_analysis/raw_data/ref_genome/sel2_NW_015504334.fna #genome sequence (fasta file or fasta embeded in GFF3 file)`
+`mkdir config`
 
-`est=/home/annahi/genome_analysis/02_assembly/rna_trinity_assembly/Trinity.fasta #set of ESTs or assemb
-led mRNA-seq in fasta format`
+`cp -r /sw/apps/bioinfo/augustus/3.2.3/rackham/config/* config/`
 
-For the genome I used the reference genome and for the transcriptome I used the assembly created by Trinity.
+`chmod -R 0777 species/human/`
 
-3. run maker
 
-The next step was to actually run maker. I created a batch-script to run maker, which can be found in the scripts folder. 
+
 
 # Alignment - TopHat
 Batch
