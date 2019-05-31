@@ -36,7 +36,13 @@ Table 1
 
 As you can see there are a lot of gaps in the scaffolds, which decreases the quality of the assembly. This should have been corrected with the GapCloser function, but as mentioned in the Methods page this command did not work for me so I moved on without performing the GapCloser and using the reference genome instead. 
 
-The other validation that was performed was to create a MUMmerplot. 
+The other validation that was performed was to create a MUMmerplot where the assembly is compared to the reference genome. The result from that is shown in figure 5, where the reference genome is represented on the x-axis and my assembly is represented on the y-axis. 
+
+![soapdenovo_validation](https://user-images.githubusercontent.com/49228087/58707353-f50afa00-83b4-11e9-948c-f91a7724de20.png)
+
+Figure 5 - MUMmerplot for genome assembly.
+
+The ideal assembly would only show a straight line in the MUMmerplot since that means that the assembly is identical to the reference genome. In this case you can see a straight line, but also some dots that diverge from the straight line. This means that there are some differences between my assembly and the reference genome.
 
 # Transcriptome Assembly
 
