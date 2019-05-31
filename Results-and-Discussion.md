@@ -53,7 +53,7 @@ Another thing that you can look at to evaluate the assembly is the N50 values th
 # Differential Expression
 ## Alignment
 
-
+The alignment resulted in a *.bam file for each development stage and tissue, which contain the actual alignment. It also resulted in a text file for each development stage and tissue where you could find the overall rad mapping rate, which is listed in table 2 below. 
 
 _Table 2 - read mapping rate from TopHat_
 
@@ -67,6 +67,8 @@ _Table 2 - read mapping rate from TopHat_
 | CS17 + Hindlimb | 68,8 % |
 
 ## Reads count
-The result from the read count can be found in the folder called 06_diff_expression. 
+The result from the read count can be found in the folder called 06_diff_expression. The read count for each development stage and tissue is represented in textiles where the count for each gene is listed and at the bottom there is a list of the number of reads that could not be assigned to a specific gene.
 
-# Biological Interpretations
+From this list I did not really see any specific genes that is extra highly expressed in the forelimb that could confirm the result from the original paper. 
+
+To be able to draw any conclusions from this and make any biological interpretations, it would be needed to perform for example DESeq, which is a method that can compare the different read counts find the differences in expression and in that way find which genes is expressed in the forelimb but not in the hindlimb and in that way fin the genes involved in the development of the bat wing. Like I mentioned on the Methods page, I did not have time to perform this test due to the time limit, but I hope that it would have confirmed the result from the paper. It would also be a good idea to perform a BLAST search to try to find out the function of those genes and see if it maker sense that they would be involved in the wing development.
