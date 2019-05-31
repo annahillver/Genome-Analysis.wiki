@@ -58,8 +58,28 @@ The transcriptome assembly was created using Trinity. The assembly was created b
 This resulted in an output Trinity.Fasta which contains the actual transcriptome assembly. 
 
 # Genome Annotation - Maker2
-The Maker2-pipeline was then used to train e gene prediction model. 
+The Maker2-pipeline was then used to train e gene prediction model, although my pipeline was a bit modified. I used the following steps for my annotation.
 
+1. Create control files.
+
+The following command was executed to create the control files needed to run maker:
+
+`maker -CTL`
+
+2. Edit the file maker_opts.ctrl
+
+Define the following lines in the control file:
+
+`genome=/home/annahi/genome_analysis/raw_data/ref_genome/sel2_NW_015504334.fna #genome sequence (fasta file or fasta embeded in GFF3 file)`
+
+`est=/home/annahi/genome_analysis/02_assembly/rna_trinity_assembly/Trinity.fasta #set of ESTs or assemb
+led mRNA-seq in fasta format`
+
+For the genome I used the reference genome and for the transcriptome I used the assembly created by Trinity.
+
+3. run maker
+
+The next step was to actually run maker. I created a batch-script to run maker, which can be found in the scripts folder. 
 
 # Alignment - TopHat
 Batch
