@@ -90,3 +90,14 @@ First I had to align the provided RNA reads to the reference genome using tophat
 first tophat script. Then I used the same bowtie index in the second script.
 
 ## Reads count - HTSeq
+Each alignment created in the tophat-step created a accepted_hits.bam which contain the actual alignment and from that one I was able to count the number of rads for each gene using HTSeq. A batch script was created for this, and can be found in the scripts folder. This was performed for all alignments divided according development stages and tissues. This means that the reads counts was counted for the following:
+
+* CS15 + Forelimb
+* CS15 + Hindlimb
+* CS16 + Forelimb
+* CS16 + Hindlimb
+* CS17 + Forelimb
+* CS17 + Hindlimb
+
+## Differential expression
+After this step I was actually supposed to perform DESeq to get the actual differential expression between the different alignment to be able to see exactly which genes were differentially expressen in the different stages and tissues, but because of some confusion in the lab manual and miscommunication I did not realize that this should have been done until it was to late to perform any more analyses. 
