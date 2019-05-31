@@ -67,6 +67,6 @@ _Table 2 - read mapping rate from TopHat_
 | CS17 + Hindlimb | 68,8 % |
 
 ## Reads count
-The result from the read count can be found in the folder called
+The result from the read count can be found in the folder called 06_diff_expression. 
 
 # Biological Interpretations
