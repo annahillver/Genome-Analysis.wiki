@@ -76,11 +76,18 @@ An extra step that was needed to get to perform to get Augustus to work on UPPMA
 
 `chmod -R 0777 species/human/`
 
+Then I had to export the new path before running maker again using the following command:
+
+`export AUGUSTUS_CONFIG_PATH="Path/to/*.maker.output/config"`
+
+When augustus was done, I ran maker one last time. 
+
+# Differential expression analysis
+The last step of the analysis was to try to examine the expression in the different development stages and tissues in order to make any biological interpretations. 
+
+## Alignment - TopHat
+First I had to align 
 
 
-
-# Alignment - TopHat
-Batch
-
-# Differential Expression - HTSeq 
+## Reads count - HTSeq
 Batch
