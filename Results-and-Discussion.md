@@ -2,7 +2,27 @@ On this page I discuss the results that I got from the methods described on the 
 
 # Preprocessing and Quality Control
 
+As mentioned in the methods, the first step was to check the quality of the provided reads using FastQC. Figure 1 shows the per base sequence quality graph for the pretrimmed wgs data, figure 2 shows the per base sequence quality graph for the raw RNA data and figure 3 shows the per base sequence quality graph for the pretrimmed RNA data.
 
+<img width="889" alt="FastQC-wgs" src="https://user-images.githubusercontent.com/49228087/58704389-19aea400-83ac-11e9-9c73-a8c42cd35b0d.png">
+
+Figure 1 - pretrimmed wgs data
+
+<img width="875" alt="FastQC-rna-raw" src="https://user-images.githubusercontent.com/49228087/58704598-e4568600-83ac-11e9-82e5-93ceb6e9457c.png">
+
+Figure 2 - Raw RNA data
+
+<img width="875" alt="FastQC-rna-pretrimmed" src="https://user-images.githubusercontent.com/49228087/58704643-08b26280-83ad-11e9-9469-5ed01a99ceec.png">
+
+Figure 3 - pretrimmed RNA data.
+
+As you can se, the raw RNA data has the most questionable quality since the quality decreases a lot at the end. Therefore the raw RNA reads were trimmed with Trimmomatic to improve the quality, and the per base sequence quality graph for the new trimmed reads is shown in figure 4.
+
+<img width="875" alt="FastQC-rna-trimmomatic" src="https://user-images.githubusercontent.com/49228087/58704793-76f72500-83ad-11e9-9ed3-4e4d9deed47f.png">
+
+Figure 4 - Trimmed RNA reads with Trimmomatic.
+
+As you can see when comparing figure 2 and 4, the quality is remarkable improved after trimming.
 
 # Genome Assembly
 
