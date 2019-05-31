@@ -53,14 +53,21 @@ Another thing that you can look at to evaluate the assembly is the N50 values th
 # Differential Expression
 ## Alignment
 
-Table 2 - read mapping rate from TopHat
+
+
+_Table 2 - read mapping rate from TopHat_
 
 | Tissue and stages | Overall read mapping rate |
 |---|---|
-| CS15 + Forelimb |
-| CS15 + Forelimb |
-| CS15 + Forelimb |
-| CS15 + Forelimb |
+| CS15 + Forelimb | 70,2 % |
+| CS15 + Hindlimb | 66,0 % |
+| CS16 + Forelimb | 70,7 % |
+| CS16 + Hindlimb | 68,2 % |
+| CS17 + Forelimb | 72,7 % |
+| CS17 + Hindlimb | 68,8 % |
+
+
+
 ## Reads count
 
 # Biological Interpretations
