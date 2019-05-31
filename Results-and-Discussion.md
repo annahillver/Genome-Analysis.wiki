@@ -6,28 +6,28 @@ As mentioned in the methods, the first step was to check the quality of the prov
 
 <img width="889" alt="FastQC-wgs" src="https://user-images.githubusercontent.com/49228087/58704389-19aea400-83ac-11e9-9c73-a8c42cd35b0d.png">
 
-Figure 1 - pretrimmed wgs data
+_Figure 1 - pretrimmed wgs data_
 
 <img width="875" alt="FastQC-rna-raw" src="https://user-images.githubusercontent.com/49228087/58704598-e4568600-83ac-11e9-82e5-93ceb6e9457c.png">
 
-Figure 2 - Raw RNA data
+_Figure 2 - Raw RNA data_
 
 <img width="875" alt="FastQC-rna-pretrimmed" src="https://user-images.githubusercontent.com/49228087/58704643-08b26280-83ad-11e9-9469-5ed01a99ceec.png">
 
-Figure 3 - pretrimmed RNA data.
+_Figure 3 - pretrimmed RNA data._
 
 As you can se, the raw RNA data has the most questionable quality since the quality decreases a lot at the end. Therefore the raw RNA reads were trimmed with Trimmomatic to improve the quality, and the per base sequence quality graph for the new trimmed reads is shown in figure 4.
 
 <img width="875" alt="FastQC-rna-trimmomatic" src="https://user-images.githubusercontent.com/49228087/58704793-76f72500-83ad-11e9-9ed3-4e4d9deed47f.png">
 
-Figure 4 - Trimmed RNA reads with Trimmomatic.
+_Figure 4 - Trimmed RNA reads with Trimmomatic._
 
 As you can see when comparing figure 2 and 4, the quality is remarkable improved after trimming.
 
 # Genome Assembly
 The genome assembly validation was performed in two ways. The first thing was to look at the output file called *.scafStatistics. This file shows some information about the created assembly. Some of the statistics are shown in table 1 below. The whole statistics file can be found in the assembly folder. 
 
-Table 1
+_Table 1 - SOAPdenovo statistics_
 
 |   | Size w/ gaps| Size w/o gaps | Mean size |
 |---|---|---|---|
@@ -40,13 +40,15 @@ The other validation that was performed was to create a MUMmerplot where the ass
 
 ![soapdenovo_validation](https://user-images.githubusercontent.com/49228087/58707353-f50afa00-83b4-11e9-948c-f91a7724de20.png)
 
-Figure 5 - MUMmerplot for genome assembly.
+_Figure 5 - MUMmerplot for genome assembly._
 
 The ideal assembly would only show a straight line in the MUMmerplot since that means that the assembly is identical to the reference genome. In this case you can see a straight line, but also some dots that diverge from the straight line. This means that there are some differences between my assembly and the reference genome.
 
-# Transcriptome Assembly
+Another thing that you can look at to evaluate the assembly is the N50 values that you can find in the *.scafStatistics file. You want the N50 to be high, but it is hard to evaluate what a high N50 value is if you do not have anything to compare with. If I would have had more time I would have performed the assembly with the software Spades as well and then compare both the N50 and the MUMmerplot from both assemblies and then choose the best assembly for the annotation. Because of the time limit I did not have this time and chose to move on with the reference genome instead.
 
 # Annotation
+
+
 
 # Differential Expression
 ## Alignment
