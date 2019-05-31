@@ -48,7 +48,7 @@ Another thing that you can look at to evaluate the assembly is the N50 values th
 
 # Annotation
 
-
+I struggled a lot with the annotation, but in the end it actually worked to train using SNAP twice and the once using AUGUSTUS. This resulted in gene predictions in the *.gff format that could be used in the next step to align my RNA reads to the reference genome and get expression rates from that.
 
 # Differential Expression
 ## Alignment
