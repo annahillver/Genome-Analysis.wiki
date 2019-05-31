@@ -11,6 +11,22 @@ The raw data was provided by the TAs of this project. Since the bat-genome is to
 
 `ln -s /proj/g2019003/nobackup/private/Your_Project/raw_data/file ./raw_data/`
 
+The provided data contained:
+
+* Pretrimmed WGS data
+* Raw RNA data
+* Pretrimmed RNA data
+* Reference genome
+
+The RNA data was collected from different development stages and tissues according to the following:
+
+* CS15 + Forelimb
+* CS15 + Hindlimb
+* CS16 + Forelimb
+* CS16 + Hindlimb
+* CS17 + Forelimb
+* CS17 + Hindlimb
+
 # Quality control
 FastQC was used to check the quality of the reads. Three different scripts were created, one for the WGS data, one for the raw RNA data and one for the pre-trimmed RNA data. The scripts can be found in the scripts folder. 
 
