@@ -48,7 +48,9 @@ For the genome assembly, SOAPdenovo was used, which is a way to align the provid
 
 Figure 1 - The libraries and their sizes.
 
-From figure 1, you can see that the the first library SRR5819799 have the average size 5500, and the next library have the average size 3000 etc. This 
+From figure 1, you can see that the the first library SRR5819799 have the average size 5500, and the next library have the average size 3000 etc. This was used to define the average insert size of each library.
+
+SOAPdenovo was then run through the following command:
 
 `SOAPdenovo-127 merall -s soapdenovo_wgs.config -K 49 -R -o output_soapdenovo_wgs`
 
