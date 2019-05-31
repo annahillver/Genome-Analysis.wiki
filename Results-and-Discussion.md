@@ -25,6 +25,18 @@ Figure 4 - Trimmed RNA reads with Trimmomatic.
 As you can see when comparing figure 2 and 4, the quality is remarkable improved after trimming.
 
 # Genome Assembly
+The genome assembly validation was performed in two ways. The first thing was to look at the output file called *.scafStatistics. This file shows some information about the created assembly. Some of the statistics are shown in table 1 below. The whole statistics file can be found in the assembly folder. 
+
+Table 1
+
+|   | Size w/ gaps| Size w/o gaps | Mean size |
+|---|---|---|---|
+| Scaffolds | 28345253 | 23980503 | 271 |
+| Contigs | 24658637 | 24658637 | 208 |
+
+As you can see there are a lot of gaps in the scaffolds, which decreases the quality of the assembly. This should have been corrected with the GapCloser function, but as mentioned in the Methods page this command did not work for me so I moved on without performing the GapCloser and using the reference genome instead. 
+
+The other validation that was performed was to create a MUMmerplot. 
 
 # Transcriptome Assembly
 
